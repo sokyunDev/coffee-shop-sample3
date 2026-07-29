@@ -1,0 +1,120 @@
+/* --- CLASSIC & NATURE COLOR PALETTE --- */
+:root {
+    --forest-green: #1E3F20;
+    --leaf-green: #4A7c59;
+    --earth-brown: #5C4033;
+    --wood-light: #8C6239;
+    --parchment: #F8F5F0;
+    --text-dark: #2C2C2C;
+}
+
+body {
+    font-family: 'Lora', serif;
+    background-color: var(--parchment);
+    color: var(--text-dark);
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: 'Playfair Display', serif;
+    color: var(--forest-green);
+}
+
+/* --- NAVIGATION --- */
+.navbar {
+    transition: background-color 0.4s ease, padding 0.4s ease;
+    padding: 20px 0;
+}
+.navbar.scrolled {
+    background-color: var(--forest-green) !important;
+    padding: 10px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.navbar-dark .navbar-nav .nav-link {
+    color: var(--parchment);
+    font-size: 1.1rem;
+    margin: 0 10px;
+}
+.navbar.scrolled .navbar-brand {
+    color: var(--parchment);
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(30, 63, 32, 0.75), rgba(92, 64, 51, 0.6)), 
+                url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover fixed;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: var(--parchment);
+}
+.hero h1 {
+    color: var(--parchment);
+    font-size: 4.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+.hero p {
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+}
+
+/* --- BUTTONS --- */
+.btn-classic {
+    background-color: var(--wood-light);
+    color: var(--parchment);
+    border: 1px solid var(--earth-brown);
+    border-radius: 0;
+    padding: 10px 25px;
+    font-family: 'Playfair Display', serif;
+    transition: 0.3s;
+}
+.btn-classic:hover {
+    background-color: var(--earth-brown);
+    color: white;
+}
+
+/* --- MENU SECTION --- */
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+    position: relative;
+}
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--leaf-green);
+    margin: 15px auto 0;
+}
+.menu-card {
+    background: #fff;
+    border: none;
+    border-radius: 0;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease;
+}
+.menu-card:hover {
+    transform: translateY(-5px);
+}
+.menu-card img {
+    height: 250px;
+    object-fit: cover;
+    border-radius: 0;
+}
+.price {
+    color: var(--leaf-green);
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: var(--forest-green);
+    color: var(--parchment);
+    padding: 3rem 0 1rem;
+}
+.cart-badge {
+    background-color: var(--wood-light);
+    color: white;
+}
